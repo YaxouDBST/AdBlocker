@@ -1,0 +1,29 @@
+/* Hide various YouTube ad containers */
+ytd-banner-promo-renderer,
+ytd-video-masthead-ad-v3-renderer,
+ytd-in-feed-ad-layout-renderer,
+ytd-ad-slot-renderer,
+yt-about-this-ad-button-model,
+ytd-promoted-sparkles-web-renderer,
+#masthead-ad,
+#player-ads,
+#panels:has(ytd-ads-engagement-panel-content-renderer),
+.ytd-video-masthead-ad-v3-renderer,
+.ytd-in-feed-ad-layout-renderer,
+.ytd-ad-slot-renderer,
+.video-ads,
+.ytp-ad-module,
+.ytp-ad-image-overlay,
+.ytp-ad-overlay-container,
+div#root.ytd-promoted-sparkles-web-renderer,
+ytd-compact-promoted-video-renderer,
+ytd-display-ad-renderer,
+.ytp-ad-text-overlay {
+    display: none !important;
+}
+
+/* Hide the ad banner above the suggested videos */
+#secondary-inner > #offer-module,
+#secondary-inner > ytd-promoted-sparkles-web-renderer {
+    display: none !important;
+}
